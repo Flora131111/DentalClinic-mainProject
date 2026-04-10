@@ -1,6 +1,6 @@
 # Dental Clinic Management System
 
-A web-based dental clinic management system built with PHP and MySQL. Features role-based access for administrators, dentists, and clients with appointment scheduling, messaging, and feedback capabilities.
+Web-based dental clinic management system built with PHP and MySQL. Features role-based access for administrators, dentists, and clients with appointment scheduling, messaging, and feedback capabilities.
 
 ## Features
 
